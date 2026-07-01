@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+numpy
+httpx
+scikit-learn
+matplotlib
+pydantic
